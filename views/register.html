@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/light.css">
+</head>
+
+<body>
+    <form method="POST" action="/register">
+        <h1>Registration Form</h1>
+
+        <div>
+            <label for="fullname">Fullname</label>
+            <input type="text" id="fullname" placeholder="Enter fullname" name="fullname" required>
+        </div>
+
+        <div>
+            <label for="regnumber">Student number</label>
+            <input type="text" id="regnumber" placeholder="Enter student number" name="regnumber" required>
+        </div>
+
+        <div>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Enter e-mail" name="email" required>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+
+</html>
